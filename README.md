@@ -1,7 +1,7 @@
 # Hi, I'm Python@coder 👋
 
-📱 App & Web Dev | 🔐 Cybersecurity | 🔌 Dev Boards & Electronics
-Turning code and circuits into practical tools.
+📱 App & Web Dev | 🔐 Cybersecurity | 🔌 Dev Boards & Electronics<br>
+**Turning code and circuits into practical tools.**
 
 ## 🚀 Featured Projects
 
